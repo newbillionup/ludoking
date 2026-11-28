@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="game.css">
 </head>
 <body class="page-game">
   <div class="bg" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><i class="grain"></i></div>
@@ -71,11 +71,11 @@
       }
       window.__lkErr = show;
       if (location.protocol === 'file:') document.addEventListener('DOMContentLoaded', function () { show('Bul fayldı kompyuterden tuwrıdan-tuwrı ashıwǵa bolmaydı. Bottaǵı túyme yamasa Cloudflare siltemesi arqalı ashıń. (file)'); });
-      window.addEventListener('error', function (e) { if (e.filename && e.filename.indexOf('/js/') > -1) show('Júklewde qátelik: ' + e.message); });
+      window.addEventListener('error', function (e) { if (e.filename && e.filename.indexOf(location.origin) === 0) show('Júklewde qátelik: ' + e.message); });
       window.addEventListener('unhandledrejection', function (e) { var m = String((e.reason && e.reason.message) || e.reason || ''); if (/import|module|fetch/i.test(m)) show('Fayl júklenbedi: ' + m); });
       setTimeout(function () { if (!window.__lkReady) show('Bet júklenbedi. Internetti tekserip, qaytadan ashıń.'); }, 15000);
     })();
   </script>
-  <script type="module" src="js/game.js"></script>
+  <script type="module" src="game.js"></script>
 </body>
 </html>
